@@ -31,25 +31,22 @@ const NavBar = () => {
                   <Button href={el.linksId} className={classes.navBtn}>
                     <span className={classes.btnText}>
                       <p>{el.title} </p>
-                      {el.iconName === "start" && <PlayCircleFilledWhiteIcon />}
-                      {el.iconName === "nav" && <MenuOpenIcon />}
-                      {el.iconName === "services" && <DesignServicesIcon />}
-                      {el.iconName === "work" && <WorkIcon />}
-                      {el.iconName === "about" && <FrontHandIcon />}
-                      {el.iconName === "contact" && (
-                        <ConnectWithoutContactIcon />
-                      )}
+                      {el.iconName === "start"}
+                      {el.iconName === "nav"}
+                      {el.iconName === "services"}
+                      {el.iconName === "work"}
+                      {el.iconName === "about"}
+                      {el.iconName === "contact"}
                     </span>
                   </Button>
                 </Box>
-                <Box className={classes.btn_ball}></Box>
               </Box>
             );
           })}
         </Box>
-        <Box className={classes.navBG_img}>
+        {/* <Box className={classes.navBG_img}>
           <img src={nav_BG} />
-        </Box>
+        </Box> */}
       </Toolbar>
     </>
   );

@@ -1,3 +1,7 @@
+* {
+  padding: 0 !important;
+}
+
 .parentBar {
   margin: 0 0 0 0;
   background: transparent;
@@ -7,58 +11,29 @@
 }
 
 .childBar {
-  margin: auto;
   display: flex;
   font-weight: 300;
   justify-content: center;
   align-items: center;
-  flex-wrap: wrap;
-
   font-size: 1rem;
   font-family: "Lexend Deca", serif;
   border: 0.1rem solid rgba(107, 107, 107, 0.55);
-  padding: 0.75rem 2.75rem 0.15rem 2.75rem;
   border-radius: 0.5rem;
   background: transparent;
   backdrop-filter: blur(2px);
   -webkit-backdrop-filter: blur(2px); /* For Safari support */
-  width: 16rem;
-  height: 80vh;
+  width: 100vw;
+  height: 3rem;
   text-transform: uppercase;
   z-index: 1;
 }
-.navBG_img {
-  position: absolute;
-  z-index: -9999;
-  left: -10%;
-  top: -75%;
-  transform: translate(-50% -50%);
-  /* letter-spacing: 1rem; */
-  font-family: "Inter", "serif";
-  display: none;
-}
-
-.navBG_img {
-  transform: scale(0.44);
-}
 
 .navItemChild_cover {
-  padding: 0.6rem 1.5rem;
   border-radius: 1.2rem;
   background-color: transparent;
   transition: 0.2s ease-in-out;
   cursor: pointer;
   border: 0.1rem solid transparent;
-}
-.btn_ball {
-  cursor: pointer;
-  height: 0.3rem;
-  width: 0.3rem;
-  margin: auto;
-  margin-top: 0.2rem;
-  border-radius: 1rem;
-  background-color: transparent;
-  transition: 0.2s ease;
 }
 
 .navBtn {

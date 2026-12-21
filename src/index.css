@@ -7,7 +7,15 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
+  /* 
+:root {
+  --background: #C2BFB7;
+  --foreground: #3D3A32;
+  --text-light: #E2DFD4;
+  --border: #8E8A82;
+  --outer-background: #FDFDFD;
+}
+  */
   /* Backgrounds */
   --bg: #f6f4f0;
   --bg-secondary: #f6f4f0;
@@ -70,7 +78,7 @@ body {
   font-family: "Inter", sans-serif;
   background: linear-gradient(180deg, var(--bg-secondary), var(--bg));
   position: relative;
-  padding: 0 2%;
+  /* padding: 0 2%; */
 }
 body::before {
   content: "";

@@ -4,11 +4,15 @@ import BasicCoverDiv from "../DRYComponents/BasicCoverDiv";
 import zeusPng from "../../assets/sitting_bg.png";
 import KeyboardDoubleArrowDownIcon from "@mui/icons-material/KeyboardDoubleArrowDown";
 import TwoFloorDiv from "../DRYComponents/TwoFloorDiv";
+import NavBar from "./NavBar.jsx";
 
 const HomePageGrid = () => {
   return (
     <>
       <BasicCoverDiv direction="row">
+        <Box>
+          <NavBar />
+        </Box>
         <Grid className={classes.leftGrid}>
           <Box>
             <p>

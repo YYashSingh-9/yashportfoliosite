@@ -16,9 +16,9 @@ const HomePage = () => {
         <Grid item id="home">
           <HomePageGrid />
         </Grid>
-        <Grid item id="navsection">
+        {/* <Grid item id="navsection">
           <NavigationSection />
-        </Grid>
+        </Grid> */}
         <Grid item id="about">
           <AboutPage />
         </Grid>
