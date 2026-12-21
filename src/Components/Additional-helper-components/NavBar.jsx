@@ -14,9 +14,9 @@ import DesignServicesIcon from "@mui/icons-material/DesignServices";
 const navItems = [
   { title: "Start here", linksId: "#home", iconName: "start" },
   { title: "Navigate", linksId: "#navsection", iconName: "nav" },
-  { title: "Know me", linksId: "#about", iconName: "about" },
-  { title: " my work", linksId: "#work", iconName: "work" },
   { title: "what i do", linksId: "", iconName: "services" },
+  { title: " my work", linksId: "#work", iconName: "work" },
+  { title: "Know me", linksId: "#about", iconName: "about" },
   { title: "let's talk", linksId: "", iconName: "contact" },
 ];
 const NavBar = () => {
@@ -33,9 +33,9 @@ const NavBar = () => {
                       <p>{el.title} </p>
                       {el.iconName === "start" && <PlayCircleFilledWhiteIcon />}
                       {el.iconName === "nav" && <MenuOpenIcon />}
-                      {el.iconName === "about" && <FrontHandIcon />}
-                      {el.iconName === "work" && <WorkIcon />}
                       {el.iconName === "services" && <DesignServicesIcon />}
+                      {el.iconName === "work" && <WorkIcon />}
+                      {el.iconName === "about" && <FrontHandIcon />}
                       {el.iconName === "contact" && (
                         <ConnectWithoutContactIcon />
                       )}
