@@ -13,10 +13,10 @@ const HomePageGrid = () => {
         <Box>
           <NavBar />
         </Box>
+
         <Grid className={classes.leftGrid}>
           <Box>
             <p>
-              {" "}
               <span className={classes.txt_highlighter}> portfolio</span> of
               Yash
             </p>
@@ -25,7 +25,9 @@ const HomePageGrid = () => {
           <Box>
             <img src={zeusPng} />
           </Box>
+          {/* <Box className={classes.pageIndicator}>
 
+</Box> */}
           <Box>
             <Button href="#navsection" className={classes.btn_base}>
               <KeyboardDoubleArrowDownIcon className={classes.btnicn} />
