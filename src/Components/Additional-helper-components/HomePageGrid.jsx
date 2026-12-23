@@ -28,9 +28,9 @@ const HomePageGrid = () => {
 
           <Box>
             <Button href="#navsection" className={classes.btn_base}>
-              Tap
+              <KeyboardDoubleArrowDownIcon className={classes.btnicn} />
             </Button>
-            <Box className={classes.btn_ball}></Box>
+            <Box className={classes.btn_title}>Scroll</Box>
           </Box>
         </Grid>
       </BasicCoverDiv>
