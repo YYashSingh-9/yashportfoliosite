@@ -2,15 +2,14 @@ import classes from "./NavBar.module.css";
 import AppBar from "@mui/material/AppBar";
 import Box from "@mui/material/Box";
 import Toolbar from "@mui/material/Toolbar";
-
 import { Button } from "@mui/material";
 
 const navItems = [
-  { title: "Start", linksId: "#home", iconName: "start" },
-  { title: "what i do", linksId: "", iconName: "services" },
-  { title: " my work", linksId: "#work", iconName: "work" },
-  { title: "Know me", linksId: "#about", iconName: "about" },
-  { title: "let's talk", linksId: "", iconName: "contact" },
+  { title: "Start", linksId: "#home-section", iconName: "start" },
+  { title: "what i do", linksId: "#my-skills-section", iconName: "services" },
+  { title: " my work", linksId: "#work-section", iconName: "work" },
+  { title: "Know me", linksId: "#about-section", iconName: "about" },
+  { title: "let's talk", linksId: "#contact-me-section", iconName: "contact" },
 ];
 const NavBar = () => {
   return (

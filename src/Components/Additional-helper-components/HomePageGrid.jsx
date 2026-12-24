@@ -29,7 +29,7 @@ const HomePageGrid = () => {
 
 </Box> */}
           <Box>
-            <Button href="#navsection" className={classes.btn_base}>
+            <Button href="#my-skills-section" className={classes.btn_base}>
               <KeyboardDoubleArrowDownIcon className={classes.btnicn} />
             </Button>
             <Box className={classes.btn_title}>Scroll</Box>
