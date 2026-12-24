@@ -25,9 +25,7 @@ const HomePageGrid = () => {
           <Box>
             <img src={zeusPng} />
           </Box>
-          {/* <Box className={classes.pageIndicator}>
 
-</Box> */}
           <Box>
             <Button href="#my-skills-section" className={classes.btn_base}>
               <KeyboardDoubleArrowDownIcon className={classes.btnicn} />

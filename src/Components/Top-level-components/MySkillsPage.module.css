@@ -1,0 +1,17 @@
+.parentDiv {
+  margin-top: 5rem;
+}
+.leftSideGrid {
+  margin-top: 5rem;
+  max-width: 49.9%;
+}
+.midLine_two {
+  width: 0.1%;
+  background-color: black;
+  margin-top: 5rem;
+}
+.rightSideGrid {
+  max-width: 49.9%;
+  flex-wrap: nowrap;
+  margin-top: 5rem;
+}
