@@ -3,6 +3,18 @@ import BasicCoverDiv from "../DRYComponents/BasicCoverDiv.jsx";
 import { Box, Grid } from "@mui/material";
 import { useSelector } from "react-redux";
 
+// Helper component.//
+const ListItem = (props) => {
+  let item_key = String(props.title.charAt(0) + props.key);
+  return (
+    <>
+      <li key={item_key} className={classes.list_item}>
+        {props.title}
+      </li>
+    </>
+  );
+};
+
 const MySkillsPage = () => {
   const techSkills = useSelector(
     (state) => state.sliceOne.myTechnicalSkills_object,
@@ -30,19 +42,37 @@ const MySkillsPage = () => {
         <Box className={classes.midLine_two}> </Box>
         <Grid item className={classes.rightSideGrid}>
           <Box className={classes.upperDisplaySection}>
-            <p>
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxx
-            </p>{" "}
+            <Box className={classes.upper_leftSection}>
+              <ul>
+                <li>Tech skills</li>
+                <hr />
+                {techSkills.map((el, i) => {
+                  return <ListItem title={el.title} key={i} />;
+                })}
+              </ul>
+            </Box>
+            <Box className={classes.upper_midSection}>
+              <ul>
+                <li>IDE skills</li>
+                <hr />
+
+                {ide_Skills.map((el, i) => {
+                  return <ListItem title={el.title} key={i} />;
+                })}
+              </ul>
+            </Box>
+            <Box className={classes.upper_rightSection}>
+              <ul>
+                <li>IDE skills</li>
+                <hr />
+
+                {non_techSkills.map((el, i) => {
+                  return <ListItem title={el.title} key={i} />;
+                })}
+              </ul>
+            </Box>
           </Box>
-          <Box className={classes.lowerDisplaySection}>
-            <p>
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxx
-            </p>{" "}
-          </Box>
+          <Box className={classes.lowerDisplaySection}></Box>
         </Grid>
       </BasicCoverDiv>
     </>

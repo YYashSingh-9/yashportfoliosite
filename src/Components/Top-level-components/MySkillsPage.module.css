@@ -27,3 +27,21 @@
   margin-right: 1rem;
   font-size: 0.9rem;
 }
+.upperDisplaySection {
+  font-family: "Inter";
+  text-transform: uppercase;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+.list_item {
+  list-style: none;
+}
+.upper_leftSection ul,
+.upper_midSection ul,
+.upper_rightSection ul {
+  list-style: none;
+}
+.upperDisplaySection hr {
+  width: 100vw;
+  margin-bottom: 0.5rem;
+}

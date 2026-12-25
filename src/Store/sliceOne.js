@@ -431,6 +431,7 @@ Uncompromising Commitment: I operate on deep trust and high work ethics—going 
       { title: "git & github", skill_info: "" },
       { title: "vscode", skill_info: "" },
       { title: "postman", skill_info: "" },
+      { title: "render hosting", skill_info: "" },
       { title: "Adobe premier pro", skill_info: "" },
       { title: "Adobe photoshop ", skill_info: "" },
       { title: "Adobe illustrator ", skill_info: "" },
