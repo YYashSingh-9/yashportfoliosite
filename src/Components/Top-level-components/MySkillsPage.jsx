@@ -12,9 +12,9 @@ const MySkillsPage = () => {
           </Box>
           <Box className={classes.subHeadingPart}>
             <p>
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-              xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+              I stand out from the crowd because I bring deep work, sharp logic,
+              and human psychology together to solve real problems, also with
+              design and aesthetical knowledge i bring best of both worlds.
             </p>
           </Box>
         </Grid>

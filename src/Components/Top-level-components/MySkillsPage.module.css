@@ -6,7 +6,7 @@
   max-width: 49.9%;
 }
 .midLine_two {
-  width: 0.1%;
+  width: 0.08%;
   background-color: black;
   margin-top: 5rem;
 }
@@ -14,4 +14,16 @@
   max-width: 49.9%;
   flex-wrap: nowrap;
   margin-top: 5rem;
+}
+.headingPart h2 {
+  font-family: "Inter";
+  font-size: 4rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-left: 1rem;
+}
+.subHeadingPart p {
+  margin-left: 1rem;
+  margin-right: 1rem;
+  font-size: 0.9rem;
 }
