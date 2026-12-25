@@ -1,8 +1,17 @@
 import classes from "./MySkillsPage.module.css";
 import BasicCoverDiv from "../DRYComponents/BasicCoverDiv.jsx";
 import { Box, Grid } from "@mui/material";
+import { useSelector } from "react-redux";
 
 const MySkillsPage = () => {
+  const techSkills = useSelector(
+    (state) => state.sliceOne.myTechnicalSkills_object,
+  );
+  const ide_Skills = useSelector((state) => state.sliceOne.myIDE_skills_object);
+  const non_techSkills = useSelector(
+    (state) => state.sliceOne.myNonTechSkills_object,
+  );
+
   return (
     <>
       <BasicCoverDiv direction="row">
