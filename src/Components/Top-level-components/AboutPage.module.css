@@ -1,15 +1,18 @@
 .parentLayer {
   padding: 0rem 10%;
-  background-color: rgb(230, 230, 230);
+  /* background-color: rgb(230, 230, 230); */
   z-index: 999;
   height: 100vh;
-  /* background-color: transparent; */
-  border-radius: 1rem;
+  width: 97vw;
+  margin: auto;
+  background-color: transparent;
+  /* border-radius: 1rem; */
+  border: 0.1rem solid rgb(23, 23, 23);
 }
 .firstLayer,
 .thirdLayer {
-  display: flex;
-  justify-content: space-between;
+  display: block;
+  /* justify-content: space-between; */
 }
 .secondLayer {
   text-align: center;
