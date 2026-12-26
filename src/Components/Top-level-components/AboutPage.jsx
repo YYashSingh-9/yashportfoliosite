@@ -32,14 +32,14 @@ const AboutPage = () => {
               pageInfo={aboutPage_Data[1]}
               clickFn={clickevent}
             />
-            <AboutSectionButton
+            {/* <AboutSectionButton
               pageInfo={aboutPage_Data[2]}
               clickFn={clickevent}
             />
             <AboutSectionButton
               pageInfo={aboutPage_Data[3]}
               clickFn={clickevent}
-            />
+            /> */}
           </Box>
           <Box className={classes.secondLayer}>
             <Box></Box>

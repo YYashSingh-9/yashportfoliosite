@@ -11,8 +11,8 @@
 }
 .firstLayer,
 .thirdLayer {
-  display: block;
-  /* justify-content: space-between; */
+  display: flex;
+  justify-content: space-between;
 }
 .secondLayer {
   text-align: center;
@@ -55,10 +55,11 @@
 .firstLayer p,
 .thirdLayer p {
   margin-top: 3rem;
-  font-size: 1.7rem;
+  font-size: 1rem;
   font-family: "Inter";
-  font-weight: 700;
-  letter-spacing: -0.1rem;
+  font-weight: 500;
+  letter-spacing: -0.02rem;
+  text-transform: uppercase;
 }
 .thirdLayer p,
 .thirdLayer p {
@@ -67,8 +68,8 @@
 .firstLayer button,
 .thirdLayer button {
   margin-top: 0.5rem;
-  font-size: 1rem;
-  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  font-family: "Inter";
   font-weight: 400;
   border-bottom: 0.1rem solid rgb(75, 75, 75);
   padding: 0.5rem 1rem;
