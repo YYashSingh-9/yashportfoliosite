@@ -2,6 +2,7 @@ import classes from "./MySkillsPage.module.css";
 import BasicCoverDiv from "../DRYComponents/BasicCoverDiv.jsx";
 import { Box, Grid } from "@mui/material";
 import { useSelector } from "react-redux";
+import PageIndicator from "../DRYComponents/PageIndicator.jsx";
 
 // Helper component.//
 const ListItem = (props) => {
@@ -37,6 +38,9 @@ const MySkillsPage = () => {
               and human psychology together to solve real problems, also with
               design and aesthetical knowledge i bring best of both worlds.
             </p>
+          </Box>
+          <Box className={classes.pgNum_Part}>
+            <PageIndicator pageNumber="2" />
           </Box>
         </Grid>
         <Box className={classes.midLine_two}> </Box>

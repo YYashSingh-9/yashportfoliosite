@@ -3,13 +3,11 @@
 }
 .leftGrid {
   width: 100%;
-  padding-top: 5rem;
-  /* padding-left: 5rem; */
   text-align: center;
   align-items: center;
   justify-content: center;
   position: relative;
-  margin-top: 5rem;
+  margin-top: 6rem;
 }
 
 .leftGrid > :nth-child(1) {
@@ -24,21 +22,12 @@
   background: rgba(11, 123, 235, 0.25);
 }
 
-.leftGrid hr {
-  background: rgba(176, 138, 90, 0.65);
-  border: none;
-  outline: none;
-  height: 0.15rem;
-  width: 25%;
-  margin-top: 1rem;
-}
 .leftGrid > :nth-child(3) {
   font-family: "Italiana", serif;
   font-size: 1rem;
   color: var(--accent-dark);
   width: 50%;
   margin: auto;
-  margin-top: 1rem;
 }
 .leftGrid > :nth-child(3) img {
   height: 30rem;

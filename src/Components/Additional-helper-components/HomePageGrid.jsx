@@ -3,8 +3,8 @@ import { Box, Grid, Button } from "@mui/material";
 import BasicCoverDiv from "../DRYComponents/BasicCoverDiv";
 import zeusPng from "../../assets/sitting_bg.png";
 import KeyboardDoubleArrowDownIcon from "@mui/icons-material/KeyboardDoubleArrowDown";
-import TwoFloorDiv from "../DRYComponents/TwoFloorDiv";
 import NavBar from "./NavBar.jsx";
+import PageIndicator from "../DRYComponents/PageIndicator.jsx";
 
 const HomePageGrid = () => {
   return (
@@ -25,7 +25,7 @@ const HomePageGrid = () => {
           <Box>
             <img src={zeusPng} />
           </Box>
-
+          <PageIndicator pageNumber="1" />
           <Box>
             <Button href="#my-skills-section" className={classes.btn_base}>
               <KeyboardDoubleArrowDownIcon className={classes.btnicn} />

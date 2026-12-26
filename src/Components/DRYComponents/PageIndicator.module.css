@@ -1,0 +1,18 @@
+.prntBox {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  margin-left: 1%;
+  font-family: "Inter";
+}
+.prntBox h3 {
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+.line {
+  background-color: rgb(107, 107, 107);
+  width: 13%;
+  margin-bottom: rem;
+  margin-left: 1rem;
+  height: 0.09rem;
+}
