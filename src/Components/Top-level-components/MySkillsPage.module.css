@@ -32,6 +32,7 @@
   text-transform: uppercase;
   text-decoration: none;
   margin-left: 1rem;
+  font-size: 1.1rem;
 }
 .list_item {
   list-style: none;
@@ -44,4 +45,7 @@
 .upperDisplaySection hr {
   width: 100vw;
   margin-bottom: 0.5rem;
+}
+.subtitle {
+  margin-top: 1rem;
 }

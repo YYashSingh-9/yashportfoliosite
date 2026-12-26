@@ -44,7 +44,7 @@ const MySkillsPage = () => {
           <Box className={classes.upperDisplaySection}>
             <Box className={classes.upper_leftSection}>
               <ul>
-                <li>Tech skills</li>
+                <li className={classes.subtitle}>Tech skills</li>
                 <hr />
                 {techSkills.map((el, i) => {
                   return <ListItem title={el.title} key={i} />;
@@ -53,9 +53,8 @@ const MySkillsPage = () => {
             </Box>
             <Box className={classes.upper_midSection}>
               <ul>
-                <li>IDE skills</li>
+                <li className={classes.subtitle}>IDE skills</li>
                 <hr />
-
                 {ide_Skills.map((el, i) => {
                   return <ListItem title={el.title} key={i} />;
                 })}
@@ -63,9 +62,8 @@ const MySkillsPage = () => {
             </Box>
             <Box className={classes.upper_rightSection}>
               <ul>
-                <li>IDE skills</li>
+                <li className={classes.subtitle}>non technical skills</li>
                 <hr />
-
                 {non_techSkills.map((el, i) => {
                   return <ListItem title={el.title} key={i} />;
                 })}
