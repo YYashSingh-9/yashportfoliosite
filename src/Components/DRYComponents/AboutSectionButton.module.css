@@ -1,0 +1,20 @@
+.btn_parent {
+  width: 40%;
+  height: 11vh;
+  text-align: center;
+  margin-left: 2rem;
+  text-align: left;
+}
+.btn_parent button {
+  margin-top: 0.4rem;
+  padding: 0.5rem 1rem;
+  background: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: "Inter";
+  border-bottom: 0.1rem solid rgb(75, 75, 75);
+  text-align: left;
+}
+.btn_icn {
+  transform: scale(0.8);
+}

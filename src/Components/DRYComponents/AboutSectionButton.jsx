@@ -26,11 +26,11 @@ const AboutSectionButton = (props) => {
   };
   return (
     <>
-      <Box>
+      <Box className={classes.btn_parent}>
         <p>{pageInfo.name}</p>
         <button onClick={clickevent}>
           {pageInfo.buttonText}
-          <ArrowOutwardIcon />
+          <ArrowOutwardIcon className={classes.btn_icn} />
         </button>
       </Box>
     </>

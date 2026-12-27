@@ -1,24 +1,25 @@
 .parentLayer {
-  padding: 0rem 10%;
-  /* background-color: rgb(230, 230, 230); */
-  z-index: 999;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 5rem;
   height: 100vh;
-  width: 97vw;
-  margin: auto;
-  background-color: transparent;
-  /* border-radius: 1rem; */
-  border: 0.1rem solid rgb(23, 23, 23);
 }
-.firstLayer,
-.thirdLayer {
-  display: flex;
-  justify-content: space-between;
+.firstLayer {
+  display: grid;
+  grid-template-rows: 5rem 5rem 5rem 5rem 5rem 5rem;
+  grid-template-columns: 1fr;
 }
 .secondLayer {
   text-align: center;
-
   height: 22rem;
   position: relative;
+}
+.subHeading h2 {
+  font-family: "Inter";
+  font-size: 4rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-left: 1rem;
 }
 
 .secondLayer > :nth-child(1) {
@@ -42,19 +43,9 @@
 .secondLayer > :nth-child(2) img {
   height: 35rem;
 }
-.firstLayer > :nth-child(1),
-.firstLayer > :nth-child(2),
-.thirdLayer > :nth-child(1),
-.thirdLayer > :nth-child(2) {
-  width: 35%;
-  height: 22vh;
-  text-align: center;
-  border-radius: 1rem;
-}
 
 .firstLayer p,
 .thirdLayer p {
-  margin-top: 3rem;
   font-size: 1rem;
   font-family: "Inter";
   font-weight: 500;
@@ -64,17 +55,6 @@
 .thirdLayer p,
 .thirdLayer p {
   margin-top: 0rem;
-}
-.firstLayer button,
-.thirdLayer button {
-  margin-top: 0.5rem;
-  font-size: 0.85rem;
-  font-family: "Inter";
-  font-weight: 400;
-  border-bottom: 0.1rem solid rgb(75, 75, 75);
-  padding: 0.5rem 1rem;
-  background: none;
-  cursor: pointer;
 }
 
 .firstLayer button:active,

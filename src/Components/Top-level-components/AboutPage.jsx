@@ -24,6 +24,9 @@ const AboutPage = () => {
       <BasicCoverDiv direction={"column"}>
         <Box className={classes.parentLayer}>
           <Box className={classes.firstLayer}>
+            <Box className={classes.subHeading}>
+              <h2>About me</h2>
+            </Box>
             <AboutSectionButton
               pageInfo={aboutPage_Data[0]}
               clickFn={clickevent}
@@ -32,30 +35,20 @@ const AboutPage = () => {
               pageInfo={aboutPage_Data[1]}
               clickFn={clickevent}
             />
-            {/* <AboutSectionButton
+            <AboutSectionButton
               pageInfo={aboutPage_Data[2]}
               clickFn={clickevent}
             />
             <AboutSectionButton
               pageInfo={aboutPage_Data[3]}
               clickFn={clickevent}
-            /> */}
+            />
           </Box>
           <Box className={classes.secondLayer}>
             <Box></Box>
             <Box>
               <img src={boystanding} />
             </Box>
-          </Box>
-          <Box className={classes.thirdLayer}>
-            <AboutSectionButton
-              pageInfo={aboutPage_Data[2]}
-              clickFn={clickevent}
-            />
-            <AboutSectionButton
-              pageInfo={aboutPage_Data[3]}
-              clickFn={clickevent}
-            />
           </Box>
           <ModalDialog
             open={modalState}
