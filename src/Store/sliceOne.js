@@ -358,8 +358,8 @@ Uncompromising Commitment: I operate on deep trust and high work ethics—going 
           "I solve real problems, pay attention to the minute details, and simply get things done.",
       },
       {
-        name: "Why i stand out from the crowd.",
-        buttonText: "Click here.",
+        name: "I stand out from the crowd",
+        buttonText: "Why? read.",
         content_Heading: "I stand out from the crowd because",
         content_subheading: `I tackle complex challenges by combining rigorous logical
           thinking with human psychology—building web apps that are structurally
@@ -387,7 +387,7 @@ Uncompromising Commitment: I operate on deep trust and high work ethics—going 
       },
       {
         name: "My direct & honest opinion.",
-        buttonText: " Very direct but explains my true self, do read.",
+        buttonText: "  Explains my true self, do read.",
         content_Heading: "I have to say this..",
         content_subheading:
           " At the end of the day, outcomes outweigh theory. It doesn't matter how many degrees or certifications sit on paper if the end product fails to deliver real value. I hold myself to a standard where execution, deep reliability, and complete delivery are non-negotiable.",

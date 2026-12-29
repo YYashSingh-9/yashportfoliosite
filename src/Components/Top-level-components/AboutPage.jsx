@@ -26,6 +26,11 @@ const AboutPage = () => {
           <Box className={classes.firstLayer}>
             <Box className={classes.subHeading}>
               <h2>About me</h2>
+              <p>
+                {" "}
+                No conventional route. Just ideas turned into reality, lessons
+                learned firsthand, and work that speaks for itself.
+              </p>
             </Box>
             <AboutSectionButton
               pageInfo={aboutPage_Data[0]}
