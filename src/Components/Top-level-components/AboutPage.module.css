@@ -67,9 +67,7 @@
 
 .firstLayer button:active,
 .thirdLayer button:active {
-  border-bottom: 0.11rem solid rgb(23, 23, 23);
   transition: 0.1s ease;
-  color: black;
   box-shadow: rgba(33, 35, 38, 0.1) 0px 12px 12px -12px;
 }
 .firstLayer button,
