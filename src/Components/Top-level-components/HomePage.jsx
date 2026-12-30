@@ -23,11 +23,11 @@ const HomePage = () => {
         <Grid item id="my-skills-section">
           <MySkillsPage />
         </Grid>
-        <Grid item id="about-section">
-          <AboutPage />
-        </Grid>
         <Grid item id="work-section">
           <MyWorkPage />
+        </Grid>
+        <Grid item id="about-section">
+          <AboutPage />
         </Grid>
       </Grid>
     </>

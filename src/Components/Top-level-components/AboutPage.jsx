@@ -6,6 +6,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { sliceActions } from "../../Store/sliceOne";
 import boystanding from "../../assets/aboutImg.png";
 import { Box } from "@mui/material";
+import PageIndicator from "../DRYComponents/PageIndicator.jsx";
 
 const AboutPage = () => {
   const aboutPage_Data = useSelector((state) => state.sliceOne.aboutPageInfo);
@@ -48,6 +49,7 @@ const AboutPage = () => {
               pageInfo={aboutPage_Data[3]}
               clickFn={clickevent}
             />
+            <PageIndicator pageNumber="4" />
           </Box>
           <Box className={classes.secondLayer}>
             <Box></Box>

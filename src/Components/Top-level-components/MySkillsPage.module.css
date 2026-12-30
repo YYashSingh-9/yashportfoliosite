@@ -6,8 +6,8 @@
   max-width: 49.9%;
 }
 .midLine_two {
-  width: 0.08%;
-  background-color: black;
+  width: 0.03rem;
+  background-color: rgb(75, 75, 75);
   margin-top: 5rem;
 }
 .rightSideGrid {

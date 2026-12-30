@@ -6,7 +6,7 @@
 }
 .firstLayer {
   display: grid;
-  grid-template-rows: 11rem 5rem 5rem 5rem 5rem 5rem;
+  grid-template-rows: 11rem 4rem 4rem 4rem 4rem 13rem;
   grid-template-columns: 1fr;
   row-gap: 0.5rem;
 }
@@ -30,14 +30,14 @@
   font-weight: 200;
 }
 .secondLayer > :nth-child(1) {
-  height: 10vh;
-  width: 30%;
+  height: 7vh;
+  width: 50%;
   background-color: rgba(11, 123, 235, 0.25);
   margin: auto;
   border: 0.1rem solid rgba(255, 255, 255, 0.3);
   border-radius: 0.2rem;
   position: absolute;
-  top: 10%;
+  top: 5%;
   left: 35%;
 }
 .secondLayer > :nth-child(2) {

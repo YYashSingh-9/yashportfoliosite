@@ -76,7 +76,7 @@ const MyWorkPage = () => {
               icon_class={iconClassFlip(isTechOpen)}
               clickFn={toggleSelection}
               btnAbout="tech"
-              btnTitle="Technical"
+              btnTitle="Technical Work"
             />
 
             {isTechOpen && (
@@ -120,7 +120,7 @@ const MyWorkPage = () => {
               icon_class={iconClassFlip(isNonTechOpen)}
               clickFn={toggleSelection}
               btnAbout="non_tech"
-              btnTitle="Non-technical"
+              btnTitle="Non-technical Work"
             />
             {isNonTechOpen && (
               <motion.div
